@@ -1,42 +1,42 @@
-Section     |   Page     |   URL
---------|------|------
-Accueil     |   index.php     |   /
-Canada     |   Biographie     |   /canada/biographie
-     |   Discographie     |   /canada/discographie
-     |   Médiathèque     |   /canada/médiatheque
-     |   Liens     |   /canada/liens
+Section     |   Page     |   URL     |   Contenu
+--------|------|------|------
+**Accueil**     |   index.php     |   /     |   Message de bienvenue + 1 à 3 actualités sans filtre
+**Canada**     |   Biographie     |   /canada/biographie     |   Affiche une biographie (voir si le contenu est à paginer)
+     |   Discographie     |   /canada/discographie     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens internes.
+     |   Médiathèque     |   /canada/mediatheque     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens internes.
+     |   Liens     |   /canada/liens     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens externes.
 **Gildas Arzel**|   |   
-     |   Actualités     |   /gildas-arzel/actualites
-     |   Biographie     |   /gildas-arzel/biographie
-     |   Discographie     |   /gildas-arzel/discographie
-     |   > En solo     |   /gildas-arzel/discographie/en-solo
-     |   > Auteur-compositeur     |   /gildas-arzel/discographie/auteur-compositeur
-     |   > Participations     |   /gildas-arzel/discographie/participations
-     |   Médiathèque     |   /gildas-arzel/médiatheque
-     |   Liens     |   /gildas-arzel/liens
+     |   Actualités     |   /gildas-arzel/actualites     |   Affiche les actualités filtrées avec l'encoche "Gildas Arzel". Page paginable. 
+     |   Biographie     |   /gildas-arzel/biographie     |   Affiche un contenu défini dans un "billet". Page paginable.
+     |   Discographie     |   /gildas-arzel/discographie     |   Contenu
+     |   > En solo     |   /gildas-arzel/discographie/en-solo     |   Contenu
+     |   > Auteur-compositeur     |   /gildas-arzel/discographie/auteur-compositeur     |   Contenu
+     |   > Participations     |   /gildas-arzel/discographie/participations     |   Contenu
+     |   Médiathèque     |   /gildas-arzel/mediatheque     |   Contenu
+     |   Liens     |   /gildas-arzel/liens     |   Contenu
 **Erick Benzi** |   |   
-     |   Actualités     |   /erick-benzi/actualites
-     |   Biographie     |   /erick-benzi/biographie
-     |   Discographie     |   /erick-benzi/discographie
-     |   > Auteur-compositeur     |   /erick-benzi/discographie/auteur-compositeur
-     |   > Participations     |   /erick-benzi/discographie/participations
-     |   Médiathèque     |   /erick-benzi/médiatheque
+     |   Actualités     |   /erick-benzi/actualites     |   Affiche les actualités filtrées avec l'encoche "Erick Benzi". Page paginable. 
+     |   Biographie     |   /erick-benzi/biographie     |   Affiche un contenu défini dans un "billet". Page paginable.
+     |   Discographie     |   /erick-benzi/discographie     |   Affiche un contenu défini dans un "billet".
+     |   > Auteur-compositeur     |   /erick-benzi/discographie/auteur-compositeur     |   Contenu
+     |   > Participations     |   /erick-benzi/discographie/participations     |   Contenu
+     |   Médiathèque     |   /erick-benzi/mediatheque     |   Contenu
      |   Liens     |   /erick-benzi/liens
 **Jacques Veneruso** |   |   
-     |   Actualités     |   /jacques-veneruso/actualites
-     |   Biographie     |   /jacques-veneruso/biographie
-     |   Discographie     |   /jacques-veneruso/discographie
-     |   > Auteur-compositeur     |   /jacques-veneruso/discographie/auteur-compositeur
-     |   > Participations     |   /jacques-veneruso/discographie/participations
-     |   Médiathèque     |   /jacques-veneruso/médiatheque
-     |   Liens     |   /jacques-veneruso/liens
+     |   Actualités     |   /jacques-veneruso/actualites     |   Affiche les actualités filtrées avec l'encoche "Jacques Veneruso". Page paginable. 
+     |   Biographie     |   /jacques-veneruso/biographie     |   Affiche un contenu défini dans un "billet". Page paginable.
+     |   Discographie     |   /jacques-veneruso/discographie     |   Affiche un contenu défini dans un "billet".
+     |   > Auteur-compositeur     |   /jacques-veneruso/discographie/auteur-compositeur     |   Contenu
+     |   > Participations     |   /jacques-veneruso/discographie/participations     |   Contenu
+     |   Médiathèque     |   /jacques-veneruso/mediatheque     |   Contenu
+     |   Liens     |   /jacques-veneruso/liens     |   Contenu
 **El Club** |   |   
-     |   Actualités     |   /el-club/actualites
-     |   Biographie     |   /el-club/biographie
-     |   Discographie     |   /el-club/discographie
-     |   Médiathèque     |   /el-club/médiatheque
-     |   Liens     |   /el-club/liens
+     |   Actualités     |   /el-club/actualites     |   Affiche les actualités filtrées avec l'encoche "El Club". Page paginable. 
+     |   Biographie     |   /el-club/biographie     |   Affiche un contenu défini dans un "billet". Page paginable.
+     |   Discographie     |   /el-club/discographie     |   Affiche un contenu défini dans un "billet".
+     |   Médiathèque     |   /el-club/mediatheque     |   Contenu
+     |   Liens     |   /el-club/liens     |   Contenu
 **Le site** |   |   
-     |   Mentions légales     |   /mentions-legales
-     |   Plan du site     |   /plan
-     |   Rechercher     |   /rechercher
+     |   Mentions légales     |   /mentions-legales     |   Contenu
+     |   Plan du site     |   /plan     |   Contenu
+     |   Rechercher     |   /rechercher     |   Contenu
