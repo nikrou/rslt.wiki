@@ -18,8 +18,25 @@ Canada     |   Biographie     |   /canada/biographie
      |   Actualités     |   /erick-benzi/actualites
      |   Biographie     |   /erick-benzi/biographie
      |   Discographie     |   /erick-benzi/discographie
-     |   > En solo     |   /erick-benzi/discographie/en-solo
      |   > Auteur-compositeur     |   /erick-benzi/discographie/auteur-compositeur
      |   > Participations     |   /erick-benzi/discographie/participations
      |   Médiathèque     |   /erick-benzi/médiatheque
      |   Liens     |   /erick-benzi/liens
+**Jacques Veneruso** |   |   
+     |   Actualités     |   /jacques-veneruso/actualites
+     |   Biographie     |   /jacques-veneruso/biographie
+     |   Discographie     |   /jacques-veneruso/discographie
+     |   > Auteur-compositeur     |   /jacques-veneruso/discographie/auteur-compositeur
+     |   > Participations     |   /jacques-veneruso/discographie/participations
+     |   Médiathèque     |   /jacques-veneruso/médiatheque
+     |   Liens     |   /jacques-veneruso/liens
+**El Club** |   |   
+     |   Actualités     |   /el-club/actualites
+     |   Biographie     |   /el-club/biographie
+     |   Discographie     |   /el-club/discographie
+     |   Médiathèque     |   /el-club/médiatheque
+     |   Liens     |   /el-club/liens
+**Le site** |   |   
+     |   Mentions légales     |   /mentions-legales
+     |   Plan du site     |   /plan
+     |   Rechercher     |   /rechercher
