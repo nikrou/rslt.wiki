@@ -1,7 +1,7 @@
 Section     |   Page     |   URL     |   Contenu
 --------|------|------|------
 **Accueil**     |   index.php     |   /     |   Message de bienvenue + 1 à 3 actualités sans filtre
-**Canada**     |   Biographie     |   /canada/biographie     |   Affiche une biographie (voir si le contenu est à paginer)
+**Canada**     |   Biographie     |   /artistes/canada     |   Affiche une biographie (voir si le contenu est à paginer)
      |   Discographie     |   /canada/discographie     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens internes.
      |   Médiathèque     |   /canada/mediatheque     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens internes.
      |   Liens     |   /canada/liens     |   Affiche un contenu défini dans un "billet" pour rédiriger vers d'autres liens externes.
